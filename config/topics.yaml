@@ -1,0 +1,33 @@
+# pos/neg describe the term itself; context words inherit the Booking field.
+Cleanliness:
+  pos: [clean, cleaned, spotless, tidy, hygienic]
+  neg: [dirty, filthy, stained, stains, grime, unclean, dust, dusty, mouldy, moldy, could be cleaner, messy, pests, insects]
+  context: [cleanliness, housekeeping]
+Check-in experience:
+  pos: [smooth arrival]
+  neg: [late check-in, long queue, check-in queue, delayed check-in]
+  context: [check-in, check in, checkin, key collection, door code, accessing room, accessing the room, accessing building, accessing the building, greeted by]
+Staff behaviour:
+  pos: [friendly staff, helpful staff, helpful receptionist, staff is very helpful, staff were very helpful, receptionists are very friendly]
+  neg: [rude staff, unhelpful staff, unfriendly staff, horrible service, poor service]
+  context: [staff, receptionist, front desk, receptionists, customer service, online reception, cleaners]
+Noise:
+  pos: [quiet, peaceful, soundproof]
+  neg: [noise, noisy, thin walls, loud, traffic noise, squeaky bed, bed was squeaky]
+  context: [soundproofing]
+Facilities:
+  pos: [strong wifi, well-equipped kitchen]
+  neg: [broken lift, lift was broken, broken elevator, no hot water, poor wifi, broken lock, broken key lock, no ventilation, no aircon, no drinking glasses]
+  context: [kitchen, shower, showers, lift, elevator, laundry, wifi, wi-fi, bathrooms, toilets, facilities, stairs]
+Location:
+  pos: [central location, well located, easy to find, close to venue, close to the venue, close to airport, close to the airport, close to everything, close to the city]
+  neg: [isolated location]
+  context: [location, station, transport, neighbourhood, neighborhood]
+Room condition:
+  pos: [spacious, comfortable bed, comfy bed, bed was comfy, bed was pretty comfy]
+  neg: [damp, mould, mold, cramped, broken bed, worn carpet, hole in the roof, hole on the roof, room smelled, room was smelling, flat pillow, bed was squeaky]
+  context: [mattress, bedding, room condition, pillow, privacy curtain, bed with curtains]
+Value for money:
+  pos: [affordable, great value, good value, reasonable price]
+  neg: [expensive, overpriced]
+  context: [value for money, price, prices, cost, cheap, reimbursed, deposit]

@@ -1,0 +1,34 @@
+<!doctype html><html lang="en">
+<title>Synthetic review collection fixture</title>
+<main>
+  <h1>Fixture property</h1>
+  <article data-testid="review-card" data-review-id="property-preview">
+    <time data-testid="review-date" datetime="2025-01-05"></time>
+    <span data-testid="review-score">6</span>
+    <p data-testid="review-positive-text">A preview outside the open review dialog.</p>
+  </article>
+</main>
+<dialog>
+  <label>Sort <select><option value="new">Newest first</option></select></label>
+  <article data-testid="review-card" data-review-id="page-one">
+    <time data-testid="review-date" datetime="2025-01-12"></time>
+    <span data-testid="review-score">8</span>
+    <p data-testid="review-positive-text">The room was clean.</p>
+  </article>
+  <button data-testid="pagination-next">Next page</button>
+</dialog>
+<script>
+  const dialog = document.querySelector("dialog");
+  const open = document.createElement("button");
+  open.textContent = "Read all reviews";
+  open.onclick = () => setTimeout(() => dialog.showModal(), 120);
+  setTimeout(() => document.querySelector("main").append(open), 120);
+  document.querySelector("[data-testid=pagination-next]").onclick = (event) => {
+    const card = dialog.querySelector("[data-testid=review-card]");
+    setTimeout(() => {
+      card.dataset.reviewId = "page-two";
+      card.querySelector("time").dateTime = "2025-01-11";
+      event.target.disabled = true;
+    }, 120);
+  };
+</script>

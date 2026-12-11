@@ -1,0 +1,3 @@
+known_review_limit: 10
+positive_rating_minimum: 8
+neutral_rating_minimum: 6

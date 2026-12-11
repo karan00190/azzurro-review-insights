@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><title>Synthetic review parser fixture</title>
+<article data-testid="review-card" data-review-id="fixture-one">
+  <time datetime="2025-01-03">Stay date</time>
+  <span data-testid="review-date">Reviewed: 12 January 2025</span>
+  <span data-testid="review-score">Scored 8.5</span>
+  <h3 data-testid="review-title">Convenient weekend stay</h3>
+  <span data-testid="reviewer-name">Fixture guest</span>
+  <span data-testid="reviewer-country">Australia</span>
+  <span data-testid="review-room-name">Single room</span>
+  <span data-testid="review-num-nights">2 nights</span>
+  <span data-testid="review-traveler-type">Solo traveller</span>
+  <p data-testid="review-positive-text">Friendly staff and a clean kitchen.</p>
+  <p data-testid="review-negative-text">Thin walls.</p>
+  <p data-testid="property-response">Thank you for the feedback.</p>
+</article>
+<article data-testid="review-card"><span>Unrecognized card</span></article>
+<script type="application/ld+json">
+{"@type":"Hotel","aggregateRating":{"reviewCount":"1,234","ratingValue":8.1},
+ "review":{"@type":"Review","datePublished":"2025-01-12","reviewRating":{"ratingValue":8.5},"reviewBody":"Same review in a second format."}}
+</script></html>

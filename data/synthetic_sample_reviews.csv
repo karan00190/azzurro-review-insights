@@ -1,0 +1,13 @@
+source,property,reviewed_on,rating,title,liked_text,disliked_text,sentiment_label
+synthetic demo,Central Sydney,2026-12-12,2.0,Needs more care,,Dirty towels and stained linen.,negative
+synthetic demo,Central Sydney,2026-12-12,6.0,Convenient base,The location was close to the station.,I could hear traffic noise.,neutral
+synthetic demo,Central Sydney,2026-12-11,5.0,Good value for a short trip,Affordable and check-in was quick.,The shower pressure was low.,negative
+synthetic demo,Darling Harbour,2026-12-11,8.0,Convenient base,The location was close to the station.,I could hear traffic noise.,positive
+synthetic demo,Darling Harbour,2026-12-10,7.0,Good value for a short trip,Affordable and check-in was quick.,The shower pressure was low.,neutral
+synthetic demo,Darling Harbour,2026-12-09,9.0,Comfortable weekend,A comfortable bed and a quiet room.,,positive
+synthetic demo,Olympic Hotel Paddington,2026-12-11,5.0,Trouble at arrival,,The check-in queue was long and the front desk took a while.,negative
+synthetic demo,Olympic Hotel Paddington,2026-12-10,10.0,Friendly welcome,Helpful receptionist and a spotless kitchen.,,positive
+synthetic demo,Olympic Hotel Paddington,2026-12-09,4.0,Needs more care,,Dirty towels and stained linen.,negative
+synthetic demo,Potts Point,2026-12-12,7.0,Good value for a short trip,Affordable and check-in was quick.,The shower pressure was low.,neutral
+synthetic demo,Potts Point,2026-12-11,9.0,Comfortable weekend,A comfortable bed and a quiet room.,,positive
+synthetic demo,Potts Point,2026-12-10,5.0,Trouble at arrival,,The check-in queue was long and the front desk took a while.,negative

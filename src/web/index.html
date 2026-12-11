@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <title>Review Insights · Azzurro Hotels</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/vendor/chart.umd.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#overview">Skip to dashboard</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/" aria-label="Azzurro Hotels home"><span class="mark">az.</span><span>Azzurro Hotels<small>Operations</small></span></a>
+      <nav aria-label="Dashboard sections"><a href="#overview">Overview</a><a href="#properties">Properties</a><a href="#guest-feedback">Guest feedback</a><a href="#reviews">Reviews</a></nav>
+      <button type="button" class="data-status" id="show-data" aria-haspopup="dialog" disabled><span id="freshness">Checking data</span></button>
+    </div>
+  </header>
+  <main class="wrap" id="overview" tabindex="-1">
+    <div class="intro">
+      <div><p class="eyebrow">Booking.com guest feedback</p><h1>Review insights</h1><p>See how ratings changed, where to follow up, and what guests are saying.</p></div>
+    </div>
+    <div class="report-controls">
+      <form id="filters" aria-label="Dashboard filters">
+        <label>Property<select id="property"><option value="">All properties</option></select></label>
+        <label>Period<select id="period"><option value="current">This week</option><option value="previous">Last week</option><option value="month">Last 30 days</option><option value="custom">Custom range</option></select></label>
+        <div id="custom" hidden><label>From<input id="start" type="date" required></label><label>To<input id="end" type="date" required></label><button type="submit">Apply</button></div>
+      </form>
+      <p class="range" id="range" aria-live="polite">Weeks run Monday–Sunday in Sydney.</p>
+    </div>
+    <div id="error" class="notice error" hidden><p id="error-text" role="alert"></p><button type="button" class="secondary" id="retry-dashboard" hidden>Try again</button></div>
+    <p id="loading" class="notice floating" role="status">Loading review data…</p>
+    <p id="freshness-warning" class="notice freshness-warning" role="status" hidden></p>
+    <div id="dashboard" hidden>
+      <section class="metrics" aria-label="Weekly review summary">
+        <article class="metric primary"><h2>Average rating</h2><div class="measure"><strong id="average">—</strong><span>/ 10</span></div><p id="comparison"></p></article>
+        <article class="metric"><h2>Reviews received</h2><strong id="count">—</strong><p id="previous-count"></p></article>
+        <article class="metric positive"><h2>Positive reviews</h2><strong id="positive">—</strong><p id="previous-positive"></p></article>
+        <article class="metric negative"><h2>Negative reviews</h2><strong id="negative">—</strong><p id="previous-negative"></p></article>
+      </section>
+      <section class="panel" id="properties" aria-labelledby="property-title">
+        <div class="heading"><div><h2 id="property-title">Property performance</h2><p>Select a property to see its ratings and reviews.</p></div></div>
+        <div class="scroll"><table class="property-table" role="table">
+          <thead><tr><th scope="col">Property</th><th scope="col">Rating</th><th scope="col">Change</th><th scope="col">Reviews</th><th scope="col">Top complaint</th><th scope="col">Status</th></tr></thead>
+          <tbody id="property-rows"></tbody>
+        </table></div>
+      </section>
+      <div class="charts" id="guest-feedback">
+        <section class="panel" aria-labelledby="trends-title">
+          <div class="heading"><div><h2 id="trends-title">Review trends</h2><p id="trend-period"></p></div><div class="legend"><span class="good">Positive</span><span class="bad">Negative</span></div></div>
+          <div class="chart" id="trend-chart"><canvas id="trends" aria-label="Weekly positive and negative review counts" role="img"></canvas></div>
+          <p id="trend-empty" class="empty" hidden>No reviews in this period.</p>
+          <details id="trend-details"><summary>View weekly counts</summary><div class="scroll"><table><thead><tr><th>Week of</th><th>Positive</th><th>Negative</th></tr></thead><tbody id="trend-rows"></tbody></table></div></details>
+        </section>
+        <section class="panel" aria-labelledby="topics-title">
+          <div class="heading"><div><h2 id="topics-title">Common complaints</h2><p>Select a topic to read the reviews behind the count.</p></div></div>
+          <ul id="topics" class="bars"></ul>
+          <div id="insights" class="insights"></div>
+        </section>
+      </div>
+      <section class="panel" id="reviews" aria-labelledby="feed-title">
+        <div class="heading"><div><h2 id="feed-title" tabindex="-1">Review feed</h2><p id="feed-count" aria-live="polite"></p></div><button type="button" class="secondary" id="export" disabled>Export CSV</button></div>
+        <form class="feed-filters" id="feed-filters">
+          <label>Search reviews<input id="query" type="search" maxlength="200" placeholder="Search guest comments"></label>
+          <label>Rating group<select id="sentiment"><option value="">All ratings</option><option value="positive">Positive</option><option value="neutral">Neutral</option><option value="negative">Negative</option></select></label>
+          <button type="submit" class="secondary">Search</button>
+          <button type="button" id="topic-filter" class="chip" hidden></button>
+        </form>
+        <p id="feed-status" role="status" hidden></p>
+        <div id="feed-actions" hidden>
+          <button id="retry-feed" type="button" class="secondary" hidden>Retry reviews</button>
+          <button id="clear-feed" type="button" class="secondary" hidden>Clear review filters</button>
+        </div>
+        <ul id="feed" class="feed"></ul>
+        <div class="pagination" id="paging" hidden><button type="button" class="secondary" id="back">Previous</button><span id="page-label"></span><button type="button" class="secondary" id="next">Next</button></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="data-dialog" aria-labelledby="data-title">
+    <div class="heading"><div><h2 id="data-title">Review data status</h2><p id="data-description"></p></div><form method="dialog"><button class="secondary">Close</button></form></div>
+    <ul class="data-properties" id="data-properties"></ul>
+  </dialog>
+</body>
+</html>

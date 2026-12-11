@@ -1,0 +1,51 @@
+liked_text,disliked_text,full_text,expected
+The sheets were spotless.,,,Cleanliness:pos
+,Dirty towels and stains on the basin.,,Cleanliness:neg
+,,The bathroom was nowhere near presentable.,Cleanliness:neg
+A clean room.,Housekeeping missed our room twice.,,Cleanliness:pos|Cleanliness:neg
+The room felt freshly scrubbed.,,,Cleanliness:pos
+,,The sink wasn't clean.,Cleanliness:neg
+Smooth arrival with a clear message.,,,Check-in experience:pos
+,Our late check-in took an hour.,,Check-in experience:neg
+,We waited outside until somebody sent the code.,,Check-in experience:neg
+Key collection was straightforward.,,,Check-in experience:pos
+,,We were left outside for an hour after arriving.,Check-in experience:neg
+,Long queue before we got the key.,,Check-in experience:neg
+Friendly staff made us feel welcome.,,,Staff behaviour:pos
+,Rude staff at the entrance.,,Staff behaviour:neg
+The front desk helped us book transport.,,,Staff behaviour:pos
+The team was warm and quick to help.,,,Staff behaviour:pos
+,The receptionist ignored our request.,,Staff behaviour:neg
+,,The staff repeatedly brushed us off.,Staff behaviour:neg
+A quiet room away from the main street.,,,Noise:pos
+,Traffic noise woke us.,,Noise:neg
+,,No noise after midnight.,Noise:pos
+,,You could hear doors slamming through the night.,Noise:neg
+,,The room wasn't very quiet.,Noise:neg
+,Our neighbours kept us awake.,,Noise:neg
+Strong WiFi all evening.,,,Facilities:pos
+,The lift was broken.,,Facilities:neg
+,,The taps only ran cold for the whole stay.,Facilities:neg
+Laundry machines worked well.,,,Facilities:pos
+,There was no hot water.,,Facilities:neg
+,The only socket was behind the bed.,,Facilities:neg
+The location was near the things we wanted to see.,,,Location:pos
+,The walk from the station took half an hour.,,Location:neg
+,,It was well located.,Location:pos
+We could walk to everything on our list.,,,Location:pos
+,The area felt too far from anything useful.,,Location:neg
+,,An isolated location without much nearby.,Location:neg
+Spacious and bright room.,,,Room condition:pos
+,The room felt damp all night.,,Room condition:neg
+,,The door frame was coming away from the wall.,Room condition:neg
+A comfortable bed and good bedding.,,,Room condition:pos
+,The mattress sagged in the middle.,,Room condition:neg
+,,The wardrobe door was hanging on one hinge.,Room condition:neg
+Great value for a single night.,,,Value for money:pos
+,Overpriced for what was included.,,Value for money:neg
+,,An affordable place for the weekend.,Value for money:pos
+,,What we got was barely worth half what we paid.,Value for money:neg
+The price worked for our budget.,,,Value for money:pos
+,The cost was higher than expected after fees.,,Value for money:neg
+,,We stayed in Sydney on a Tuesday.,
+I travelled alone.,,,

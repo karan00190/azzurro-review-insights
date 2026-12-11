@@ -1,0 +1,4 @@
+minimum_sample: 5
+attention_rating_drop: 0.5
+attention_negative_share: 0.30
+stale_after_hours: 48

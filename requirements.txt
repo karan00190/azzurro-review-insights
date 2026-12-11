@@ -1,0 +1,9 @@
+beautifulsoup4>=4.12,<5
+fastapi>=0.104,<1
+httpx>=0.25,<1
+playwright>=1.51,<2
+pydantic>=2.5,<3
+PyYAML>=6,<7
+pytest>=7,<10
+tzdata
+uvicorn>=0.24,<1
