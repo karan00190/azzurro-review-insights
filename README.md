@@ -2,6 +2,7 @@
 
 A local, read-only operations dashboard for four Azzurro Hotels properties. Compare guest ratings, see recurring complaints, and read or export the reviews behind the numbers.
 
+![Review Insights](image.png)
 ## Run the dashboard with real reviews
 
 Use Python 3.11 or newer with SQLite 3.37+ and its JSON functions. From the extracted source directory, run these PowerShell commands. The bundled sample loads offline after dependencies are installed.
@@ -95,6 +96,8 @@ The 40 real reviews have AI-assisted reference labels for the eight topics in th
 
 Some facility keywords also match comments about bathroom cleanliness, which explains the extra facility tags. The 50 synthetic fixtures remain available as a separate regression check by running the evaluator without a path. To evaluate a new labeled CSV, use columns liked_text, disliked_text, full_text and expected. The expected column takes labels such as Noise:neg or Cleanliness:pos, with a pipe between multiple labels. Leave it empty when no topic applies.
 
+
+### Screenshots
 
 ![Review Insights](image.png)
 ![Review trends and common complaints](image-1.png)
